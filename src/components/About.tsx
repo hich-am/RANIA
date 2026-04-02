@@ -10,7 +10,7 @@ export default function About() {
   ];
 
   return (
-    <section className="py-24 md:py-32 px-4 bg-brand-beige selection:bg-brand-black selection:text-white">
+    <section id="about" className="py-24 md:py-32 px-4 bg-brand-beige selection:bg-brand-black selection:text-white">
       <div className="max-w-4xl mx-auto text-center">
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}

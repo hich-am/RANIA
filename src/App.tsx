@@ -1,3 +1,4 @@
+import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import StatsStrip from './components/StatsStrip';
 import PortfolioGrid from './components/PortfolioGrid';
@@ -9,6 +10,7 @@ import Footer from './components/Footer';
 function App() {
   return (
     <main className="min-h-screen bg-brand-beige selection:bg-brand-black selection:text-white">
+      <Navbar />
       <Hero />
       <StatsStrip />
       <PortfolioGrid />

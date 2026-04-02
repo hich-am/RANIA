@@ -3,7 +3,7 @@ import { Play } from 'lucide-react';
 
 export default function SocialSection() {
   return (
-    <section className="bg-brand-black text-white py-24 md:py-32 px-4 md:px-12 overflow-hidden">
+    <section id="on-screen" className="bg-brand-black text-white py-24 md:py-32 px-4 md:px-12 overflow-hidden">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-center gap-12 md:gap-24">
         
         {/* Mockup Container */}

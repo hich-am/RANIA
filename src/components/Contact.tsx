@@ -13,7 +13,7 @@ export default function Contact() {
 
   return (
     <>
-      <section className="bg-brand-black text-white py-32 md:py-48 px-4 flex justify-center items-center text-center overflow-hidden relative">
+      <section id="contact" className="bg-brand-black text-white py-32 md:py-48 px-4 flex justify-center items-center text-center overflow-hidden relative">
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
