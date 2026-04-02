@@ -6,8 +6,11 @@ export default function Footer() {
         <p className="font-sans text-xs uppercase tracking-widest mb-8">
           Model &bull; Actress &bull; Creator
         </p>
-        <p className="font-sans text-xs opacity-60">
+        <p className="font-sans text-xs opacity-60 mb-2">
           &copy; {new Date().getFullYear()} Rania Omari. All rights reserved.
+        </p>
+        <p className="font-sans text-xs opacity-60">
+          Made by <a href="https://heeshvisuals.vercel.app" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline underline-offset-4">heesh visuals</a>
         </p>
       </div>
     </footer>
