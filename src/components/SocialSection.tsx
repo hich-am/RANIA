@@ -29,7 +29,7 @@ export default function SocialSection() {
             </div>
             {/* Mockup UI items */}
             <div className="absolute bottom-6 left-4 right-4 text-left">
-              <p className="font-sans text-sm font-semibold mb-1">@raniaomari</p>
+              <p className="font-sans text-sm font-semibold mb-1">@rania_rux</p>
               <p className="font-sans text-xs opacity-80">Behind the scenes on set... ✨🎬</p>
             </div>
           </div>
@@ -52,7 +52,7 @@ export default function SocialSection() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-8">
-            <div className="flex items-center gap-3">
+            <a href="https://www.tiktok.com/@ainar_xur?_t=ZM-8tMTK4yMIyb&_r=1" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:opacity-80 transition-opacity cursor-pointer">
               <div className="w-12 h-12 rounded-full border border-zinc-700 flex items-center justify-center">
                 <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z" />
@@ -62,11 +62,11 @@ export default function SocialSection() {
                 <p className="font-sans text-xl font-medium">100K</p>
                 <p className="font-sans text-xs text-zinc-500 uppercase tracking-widest">TikTok</p>
               </div>
-            </div>
+            </a>
 
             <div className="hidden sm:block w-px h-10 bg-zinc-800"></div>
 
-            <div className="flex items-center gap-3">
+            <a href="https://www.instagram.com/rania_rux/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:opacity-80 transition-opacity cursor-pointer">
               <div className="w-12 h-12 rounded-full border border-zinc-700 flex items-center justify-center">
                 <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -78,7 +78,7 @@ export default function SocialSection() {
                 <p className="font-sans text-xl font-medium">16K</p>
                 <p className="font-sans text-xs text-zinc-500 uppercase tracking-widest">Instagram</p>
               </div>
-            </div>
+            </a>
           </div>
         </motion.div>
 
